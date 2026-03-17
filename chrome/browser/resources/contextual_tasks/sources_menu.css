@@ -1,0 +1,47 @@
+/* Copyright 2025 The Chromium Authors
+ * Use of this source code is governed by a BSD-style license that can be
+ * found in the LICENSE file. */
+
+/* #css_wrapper_metadata_start
+ * #type=style-lit
+ * #import=chrome://resources/cr_elements/cr_shared_vars.css.js
+ * #import=chrome://resources/cr_elements/mwb_shared_vars.css.js
+ * #scheme=relative
+ * #css_wrapper_metadata_end */
+
+:host {
+  --mwb-primary-text-font-size: 12px;
+  --mwb-secondary-text-font-size: 11px;
+}
+
+.dropdown-item {
+  display: flex;
+  align-items: center;
+  padding: 5px var(--mwb-list-item-horizontal-margin);
+  width: 320px
+}
+
+cr-action-menu {
+  --cr-menu-border-radius: 16px;
+  --cr-action-menu-padding: 25px 0px;
+}
+
+.header {
+  color: var(--cr-primary-text-color);
+  padding: 8px var(--mwb-list-item-horizontal-margin);
+}
+
+/* Top padding for the main header, "Shared tabs and files" */
+cr-action-menu > .header:first-child {
+  font-weight: bold;
+}
+
+.file-icon {
+  background-color: var(--color-composebox-pdf-chip-icon-background,
+      --color-composebox-background);
+  border-radius: var(--pdf-icon-border-radius, 4px);
+  box-sizing: border-box;
+  color: var(--color-composebox-pdf-chip-icon-border);
+  height: var(--mwb-icon-size);
+  width: var(--mwb-icon-size);
+}
